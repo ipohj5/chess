@@ -1,0 +1,24 @@
+KÄYTTÖOHJE
+
+Kyseessä on shakkipeli, jossa on kaksi pelaajaa: musta ja valkoinen. Valkoinen aloittaa.
+Pelaajat vuorollaan valitsevat oman värisen shakkinappulan, jota haluavat liikuttaa. Tämän
+jälkeen shakkinappula voidaan siirtää ruutuun, joihin tulee punainen korostus.Kun nappula
+on siirretty, pelivuoro siirtyy toiselle pelaajalle. Tätä jatkuu niin kauan, kunnes kuningas syödään
+ja peli päättyy. Pelin voi lopettaa myös quit-painikkeesta. Restart-painike aloittaa pelin alusta.
+
+Nappuloiden liikkumissäännöt:
+
+SOTILAS - Liikkuu yhden ruudun eteenpäin paitsi ensimmäisellä kerralla halutessa kaksi ruutua.
+Voi syödä vastapuolen nappulan diagonaalisesti.
+
+RATSU - Hyppää kaksi ruutua vaaka- tai pystysuunnassa hänen edessään, ja siitä yksi ruutu kohtisuorassa
+sivulle. Syö nappulan, jos ruudussa on vastapuolen nappula.
+
+TORNI - Voi liikkua vaaka- tai pystysuoraan, kunnes vastaan tulee nappula tai seinä. Syö nappulan, jos
+reitillä on vastapuolen nappula.
+
+LÄHETTI - Toimii samalla tavalla kuin torni, mutta se liikkuu diagonaalisesti.
+
+KUNINGATAR - On yhdistelmä tornin ja lähetin liikkumisesta.
+
+KUNINGAS - Liikkuu yhden ruudun eteenpäin mihin tahansa suuntaan.
