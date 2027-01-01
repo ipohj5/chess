@@ -5,13 +5,6 @@
  * Sen jälkeen shakkinappuloita voidaan siirtää vuorotellen pelaajien kesken.
  * Graafinen käyttöliittymä päivittyy jokaisen pelisiirron jälkeen. Peli
  * noudattaa shakin pelisääntöjä, jotka on kirjattu käyttöohjeessa.
- *
- *  Ohjelman kirjoittaja ( Täytä omilla tiedoillasi )
- * Nimi: Iida Pohjalainen
- * Opiskelijanumero: ***REMOVED***
- * Käyttäjätunnus: ***REMOVED*** ( Git-repositorion hakemistonimi. )
- * E-Mail: ***REMOVED***
- * Palautteen kieli (fi/en): fi
  * */
 
 
